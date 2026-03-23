@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For smooth page transitions and interactive element animations"
+  "react-dropzone": "For professional drag-and-drop file upload interactions"
+  "lucide-react": "For crisp, modern icons"
+
+images:
+  - path: "artifacts/watermark-remover/public/images/bg-pattern.png"
+    description: "Extremely subtle, minimalistic geometric mesh gradient in very light professional blue and white. High key, low contrast, abstract, suitable for a premium SaaS background."
+    aspect_ratio: "16:9"
+
+notes:
+  - "Using direct fetch for /api/watermark/remove as requested, bypassing generated hooks."
+  - "Image processing requires converting File to base64 on the client before sending."
